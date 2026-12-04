@@ -2327,6 +2327,54 @@ const stationCommuteData = {
         "route_summary": "西横浜→[乗換1回]→大手町(東京都)",
         "lines_used": "相鉄本線,東海道線",
         "exit_info": ""
+    },
+    "星川": {
+        "line": "",
+        "train_min": 35,
+        "station_to_office_min": 50,
+        "transfers": 2,
+        "arrival_station": "大手町(東京都)",
+        "arrival_walk_min": 9,
+        "transit_walk_min": 6,
+        "route_summary": "星川→[乗換2回]→大手町(東京都)",
+        "lines_used": "相鉄本線,東海道線,丸ノ内線",
+        "exit_info": ""
+    },
+    "日吉本町": {
+        "line": "",
+        "train_min": 43,
+        "station_to_office_min": 52,
+        "transfers": 1,
+        "arrival_station": "大手町(東京都)",
+        "arrival_walk_min": 6,
+        "transit_walk_min": 3,
+        "route_summary": "日吉本町→[乗換1回]→大手町(東京都)",
+        "lines_used": "グリーンライン,目黒線",
+        "exit_info": ""
+    },
+    "宿河原": {
+        "line": "",
+        "train_min": 40,
+        "station_to_office_min": 48,
+        "transfers": 1,
+        "arrival_station": "大手町(東京都)",
+        "arrival_walk_min": 5,
+        "transit_walk_min": 3,
+        "route_summary": "宿河原→[乗換1回]→大手町(東京都)",
+        "lines_used": "南武線,田園都市線",
+        "exit_info": ""
+    },
+    "県庁前": {
+        "line": "",
+        "train_min": 53,
+        "station_to_office_min": 67,
+        "transfers": 2,
+        "arrival_station": "東京",
+        "arrival_walk_min": 8,
+        "transit_walk_min": 6,
+        "route_summary": "県庁前→[乗換2回]→東京",
+        "lines_used": "千葉都市モノレール,総武線快速,丸ノ内線",
+        "exit_info": ""
     }
 };
 
