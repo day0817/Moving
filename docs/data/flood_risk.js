@@ -1,6 +1,6 @@
 // 自動生成ファイル（scripts/check_flood_risk.py）。直接編集しないこと。
 // 手動評価・被害実績は data/flood_risk_notes.json を編集して再生成する。
-const floodRiskUpdatedAt = "2026/12/04";
+const floodRiskUpdatedAt = "2026/12/11";
 const floodRiskData = {
   "layers": {
     "flood": {
@@ -164,69 +164,6 @@ const floodRiskData = {
         "source": "gsi",
         "precision": "chome",
         "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.787903,139.917480&z=16&base=pale"
-      }
-    },
-    "千葉県松戸市大金平１": {
-      "level": "medium",
-      "source": "auto",
-      "history": [],
-      "auto": {
-        "status": "ok",
-        "level": "medium",
-        "checked_at": "2026/09/26",
-        "reasons": [
-          "周辺150m以内に 洪水（想定最大規模） 0.5〜3m（1階床上） の区域",
-          "周辺150m以内に土砂災害警戒区域"
-        ],
-        "layers": {
-          "flood": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 2
-          },
-          "hanran": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          },
-          "kagan": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          },
-          "hightide": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          },
-          "tsunami": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          },
-          "naisui": {
-            "status": "unavailable"
-          },
-          "dosya": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 1
-          }
-        },
-        "unknown_colors": []
-      },
-      "manual": {
-        "level": "high",
-        "reason": "坂川沿いの田畑を区画整理した住宅地（常磐線の西の低地）",
-        "date": "2026/09/23"
-      },
-      "point": {
-        "lat": 35.834362,
-        "lng": 139.926605,
-        "title": "千葉県松戸市大金平一丁目",
-        "source": "gsi",
-        "precision": "chome",
-        "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.834362,139.926605&z=16&base=pale"
       }
     },
     "千葉県松戸市松戸新田": {
@@ -422,6 +359,75 @@ const floodRiskData = {
         "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.789158,139.901306&z=16&base=pale"
       }
     },
+    "千葉県船橋市西習志野１": {
+      "level": "low",
+      "source": "auto",
+      "history": [
+        {
+          "level": null,
+          "date": "2026/09",
+          "text": "台風25号で船橋市内陸部の高台のくぼ地に道路冠水の報告",
+          "url": "https://weathernews.jp/news/202609/220091/"
+        }
+      ],
+      "auto": {
+        "status": "ok",
+        "level": "low",
+        "checked_at": "2026/09/26",
+        "reasons": [
+          "周辺150m以内に 洪水（想定最大規模） 0.5m未満（床下程度） の区域"
+        ],
+        "layers": {
+          "flood": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 1
+          },
+          "hanran": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "kagan": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "hightide": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "tsunami": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "naisui": {
+            "status": "unavailable"
+          },
+          "dosya": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          }
+        },
+        "unknown_colors": []
+      },
+      "manual": {
+        "level": "low",
+        "reason": "下総台地。高台のくぼ地は冠水に注意",
+        "date": "2026/09/23"
+      },
+      "point": {
+        "lat": 35.72382,
+        "lng": 140.03299,
+        "title": "千葉県船橋市西習志野一丁目",
+        "source": "gsi",
+        "precision": "chome",
+        "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.723820,140.032990&z=16&base=pale"
+      }
+    },
     "千葉県船橋市西船２": {
       "level": "low",
       "source": "auto",
@@ -598,6 +604,64 @@ const floodRiskData = {
         "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.881683,139.643707&z=16&base=pale"
       }
     },
+    "埼玉県三郷市新和１": {
+      "level": "extreme",
+      "source": "auto",
+      "history": [],
+      "auto": {
+        "status": "ok",
+        "level": "extreme",
+        "checked_at": "2026/12/11",
+        "reasons": [
+          "洪水（想定最大規模）: 3〜5m（2階床上）",
+          "周辺150m以内に家屋倒壊等氾濫想定区域（河岸侵食）"
+        ],
+        "layers": {
+          "flood": {
+            "status": "ok",
+            "center": 3,
+            "nearby": 3
+          },
+          "hanran": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "kagan": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 1
+          },
+          "hightide": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "tsunami": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "naisui": {
+            "status": "unavailable"
+          },
+          "dosya": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          }
+        },
+        "unknown_colors": []
+      },
+      "point": {
+        "lat": 35.820122,
+        "lng": 139.881897,
+        "title": "埼玉県三郷市新和一丁目",
+        "source": "gsi",
+        "precision": "chome",
+        "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.820122,139.881897&z=16&base=pale"
+      }
+    },
     "埼玉県川口市芝４": {
       "level": "high",
       "source": "auto",
@@ -712,70 +776,6 @@ const floodRiskData = {
         "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.810135,139.707809&z=16&base=pale"
       }
     },
-    "埼玉県戸田市本町５": {
-      "level": "extreme",
-      "source": "auto",
-      "history": [],
-      "auto": {
-        "status": "ok",
-        "level": "extreme",
-        "checked_at": "2026/09/26",
-        "reasons": [
-          "洪水（想定最大規模）: 5〜10m（2階軒下以上）",
-          "周辺150m以内に家屋倒壊等氾濫想定区域（氾濫流）",
-          "周辺150m以内に家屋倒壊等氾濫想定区域（河岸侵食）"
-        ],
-        "layers": {
-          "flood": {
-            "status": "ok",
-            "center": 4,
-            "nearby": 4
-          },
-          "hanran": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 1
-          },
-          "kagan": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 1
-          },
-          "hightide": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          },
-          "tsunami": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          },
-          "naisui": {
-            "status": "unavailable"
-          },
-          "dosya": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          }
-        },
-        "unknown_colors": []
-      },
-      "manual": {
-        "level": "extreme",
-        "reason": "荒川決壊で市の大部分が2階床上、深い所は3階床上まで。水が引くまで最大7日",
-        "date": "2026/09/23"
-      },
-      "point": {
-        "lat": 35.805103,
-        "lng": 139.678375,
-        "title": "埼玉県戸田市本町五丁目",
-        "source": "gsi",
-        "precision": "chome",
-        "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.805103,139.678375&z=16&base=pale"
-      }
-    },
     "埼玉県朝霞市仲町２": {
       "level": "low",
       "source": "auto",
@@ -836,75 +836,6 @@ const floodRiskData = {
         "source": "gsi",
         "precision": "chome",
         "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.795135,139.602097&z=16&base=pale"
-      }
-    },
-    "埼玉県草加市吉町５": {
-      "level": "high",
-      "source": "auto",
-      "history": [
-        {
-          "level": null,
-          "date": "2023/06",
-          "text": "2023年6月の大雨（台風2号）で草加市に災害救助法が適用",
-          "url": "https://www.saitama-np.co.jp/articles/30980/postDetail"
-        }
-      ],
-      "auto": {
-        "status": "ok",
-        "level": "high",
-        "checked_at": "2026/09/26",
-        "reasons": [
-          "洪水（想定最大規模）: 0.5〜3m（1階床上）"
-        ],
-        "layers": {
-          "flood": {
-            "status": "ok",
-            "center": 2,
-            "nearby": 2
-          },
-          "hanran": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          },
-          "kagan": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          },
-          "hightide": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          },
-          "tsunami": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          },
-          "naisui": {
-            "status": "unavailable"
-          },
-          "dosya": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          }
-        },
-        "unknown_colors": []
-      },
-      "manual": {
-        "level": "high",
-        "reason": "水のたまりやすい低地。荒川・利根川・綾瀬川など11河川の浸水想定が重なる",
-        "date": "2026/09/23"
-      },
-      "point": {
-        "lat": 35.820438,
-        "lng": 139.804062,
-        "title": "埼玉県草加市吉町五丁目",
-        "source": "gsi",
-        "precision": "chome",
-        "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.820438,139.804062&z=16&base=pale"
       }
     },
     "埼玉県蕨市中央２": {
@@ -1148,23 +1079,22 @@ const floodRiskData = {
         "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.753571,139.860794&z=16&base=pale"
       }
     },
-    "東京都足立区島根３": {
-      "level": "extreme",
+    "東京都西東京市ひばりが丘北３": {
+      "level": "low",
       "source": "auto",
       "history": [],
       "auto": {
         "status": "ok",
-        "level": "extreme",
-        "checked_at": "2026/11/20",
+        "level": "low",
+        "checked_at": "2026/10/16",
         "reasons": [
-          "洪水（想定最大規模）: 3〜5m（2階床上）",
-          "周辺150m以内に 高潮（想定最大規模） 0.5m未満（床下程度） の区域"
+          "調べた範囲に浸水・土砂災害の想定区域はありません"
         ],
         "layers": {
           "flood": {
             "status": "ok",
-            "center": 3,
-            "nearby": 3
+            "center": 0,
+            "nearby": 0
           },
           "hanran": {
             "status": "ok",
@@ -1179,7 +1109,7 @@ const floodRiskData = {
           "hightide": {
             "status": "ok",
             "center": 0,
-            "nearby": 1
+            "nearby": 0
           },
           "tsunami": {
             "status": "ok",
@@ -1198,12 +1128,12 @@ const floodRiskData = {
         "unknown_colors": []
       },
       "point": {
-        "lat": 35.779602,
-        "lng": 139.794495,
-        "title": "東京都足立区島根三丁目",
+        "lat": 35.752274,
+        "lng": 139.546585,
+        "title": "東京都西東京市ひばりが丘北三丁目",
         "source": "gsi",
         "precision": "chome",
-        "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.779602,139.794495&z=16&base=pale"
+        "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.752274,139.546585&z=16&base=pale"
       }
     },
     "神奈川県川崎市多摩区宿河原４": {
@@ -1498,15 +1428,27 @@ const floodRiskData = {
         "precision": "chome",
         "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.503750,139.639984&z=16&base=pale"
       }
+    }
+  },
+  "stations": {
+    "さいたま新都心": {
+      "level": "low",
+      "source": "manual",
+      "history": [],
+      "manual": {
+        "level": "low",
+        "reason": "大宮台地",
+        "date": "2026/09/23"
+      }
     },
-    "神奈川県横浜市都筑区中川４": {
+    "ひばりヶ丘": {
       "level": "low",
       "source": "auto",
       "history": [],
       "auto": {
         "status": "ok",
         "level": "low",
-        "checked_at": "2026/10/09",
+        "checked_at": "2026/10/16",
         "reasons": [
           "調べた範囲に浸水・土砂災害の想定区域はありません"
         ],
@@ -1548,24 +1490,12 @@ const floodRiskData = {
         "unknown_colors": []
       },
       "point": {
-        "lat": 35.559467,
-        "lng": 139.566956,
-        "title": "神奈川県横浜市都筑区中川四丁目",
-        "source": "gsi",
-        "precision": "chome",
-        "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.559467,139.566956&z=16&base=pale"
-      }
-    }
-  },
-  "stations": {
-    "さいたま新都心": {
-      "level": "low",
-      "source": "manual",
-      "history": [],
-      "manual": {
-        "level": "low",
-        "reason": "大宮台地",
-        "date": "2026/09/23"
+        "lat": 35.751609,
+        "lng": 139.5447014,
+        "title": "ひばりヶ丘駅",
+        "source": "station",
+        "precision": "station",
+        "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.751609,139.544701&z=16&base=pale"
       }
     },
     "みのり台": {
@@ -1623,6 +1553,65 @@ const floodRiskData = {
         "source": "station",
         "precision": "station",
         "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.789292,139.929204&z=16&base=pale"
+      }
+    },
+    "三郷中央": {
+      "level": "high",
+      "source": "auto",
+      "history": [],
+      "auto": {
+        "status": "ok",
+        "level": "high",
+        "checked_at": "2026/11/06",
+        "reasons": [
+          "洪水（想定最大規模）: 0.5〜3m（1階床上）",
+          "周辺150m以内に 洪水（想定最大規模） 3〜5m（2階床上） の区域",
+          "周辺150m以内に家屋倒壊等氾濫想定区域（河岸侵食）"
+        ],
+        "layers": {
+          "flood": {
+            "status": "ok",
+            "center": 2,
+            "nearby": 3
+          },
+          "hanran": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "kagan": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 1
+          },
+          "hightide": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "tsunami": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "naisui": {
+            "status": "unavailable"
+          },
+          "dosya": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          }
+        },
+        "unknown_colors": []
+      },
+      "point": {
+        "lat": 35.823457,
+        "lng": 139.8784581,
+        "title": "三郷中央駅",
+        "source": "station",
+        "precision": "station",
+        "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.823457,139.878458&z=16&base=pale"
       }
     },
     "上本郷": {
@@ -1870,63 +1859,6 @@ const floodRiskData = {
         "source": "station",
         "precision": "station",
         "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.881207,139.626022&z=16&base=pale"
-      }
-    },
-    "中川": {
-      "level": "low",
-      "source": "auto",
-      "history": [],
-      "auto": {
-        "status": "ok",
-        "level": "low",
-        "checked_at": "2026/10/09",
-        "reasons": [
-          "調べた範囲に浸水・土砂災害の想定区域はありません"
-        ],
-        "layers": {
-          "flood": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          },
-          "hanran": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          },
-          "kagan": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          },
-          "hightide": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          },
-          "tsunami": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          },
-          "naisui": {
-            "status": "unavailable"
-          },
-          "dosya": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          }
-        },
-        "unknown_colors": []
-      },
-      "point": {
-        "lat": 35.5629066,
-        "lng": 139.5699517,
-        "title": "中川駅",
-        "source": "station",
-        "precision": "station",
-        "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.562907,139.569952&z=16&base=pale"
       }
     },
     "久地": {
@@ -2293,6 +2225,63 @@ const floodRiskData = {
         "source": "station",
         "precision": "station",
         "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.800615,139.912214&z=16&base=pale"
+      }
+    },
+    "北習志野": {
+      "level": "low",
+      "source": "auto",
+      "history": [],
+      "auto": {
+        "status": "ok",
+        "level": "low",
+        "checked_at": "2026/09/26",
+        "reasons": [
+          "調べた範囲に浸水・土砂災害の想定区域はありません"
+        ],
+        "layers": {
+          "flood": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "hanran": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "kagan": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "hightide": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "tsunami": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "naisui": {
+            "status": "unavailable"
+          },
+          "dosya": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          }
+        },
+        "unknown_colors": []
+      },
+      "point": {
+        "lat": 35.7216072,
+        "lng": 140.0421662,
+        "title": "北習志野駅",
+        "source": "station",
+        "precision": "station",
+        "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.721607,140.042166&z=16&base=pale"
       }
     },
     "南流山": {
@@ -2902,67 +2891,6 @@ const floodRiskData = {
         "source": "station",
         "precision": "station",
         "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.791951,139.938384&z=16&base=pale"
-      }
-    },
-    "新松戸": {
-      "level": "extreme",
-      "source": "auto",
-      "history": [],
-      "auto": {
-        "status": "ok",
-        "level": "extreme",
-        "checked_at": "2026/10/30",
-        "reasons": [
-          "洪水（想定最大規模）: 3〜5m（2階床上）",
-          "高潮（想定最大規模）: 0.5m未満（床下程度）",
-          "周辺150m以内に 高潮（想定最大規模） 3〜5m（2階床上） の区域",
-          "周辺150m以内に家屋倒壊等氾濫想定区域（河岸侵食）",
-          "周辺150m以内に土砂災害警戒区域"
-        ],
-        "layers": {
-          "flood": {
-            "status": "ok",
-            "center": 3,
-            "nearby": 4
-          },
-          "hanran": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          },
-          "kagan": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 1
-          },
-          "hightide": {
-            "status": "ok",
-            "center": 1,
-            "nearby": 3
-          },
-          "tsunami": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          },
-          "naisui": {
-            "status": "unavailable"
-          },
-          "dosya": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 1
-          }
-        },
-        "unknown_colors": []
-      },
-      "point": {
-        "lat": 35.8256746,
-        "lng": 139.9204639,
-        "title": "新松戸駅",
-        "source": "station",
-        "precision": "station",
-        "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.825675,139.920464&z=16&base=pale"
       }
     },
     "新柴又": {
@@ -3833,63 +3761,6 @@ const floodRiskData = {
         "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.636985,140.092676&z=16&base=pale"
       }
     },
-    "草加": {
-      "level": "high",
-      "source": "auto",
-      "history": [],
-      "auto": {
-        "status": "ok",
-        "level": "high",
-        "checked_at": "2026/09/26",
-        "reasons": [
-          "洪水（想定最大規模）: 0.5〜3m（1階床上）"
-        ],
-        "layers": {
-          "flood": {
-            "status": "ok",
-            "center": 2,
-            "nearby": 2
-          },
-          "hanran": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          },
-          "kagan": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          },
-          "hightide": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          },
-          "tsunami": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          },
-          "naisui": {
-            "status": "unavailable"
-          },
-          "dosya": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          }
-        },
-        "unknown_colors": []
-      },
-      "point": {
-        "lat": 35.8285132,
-        "lng": 139.8013292,
-        "title": "草加駅",
-        "source": "station",
-        "precision": "station",
-        "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.828513,139.801329&z=16&base=pale"
-      }
-    },
     "菊名": {
       "level": "low",
       "source": "auto",
@@ -4071,64 +3942,6 @@ const floodRiskData = {
         "source": "station",
         "precision": "station",
         "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.815586,139.704479&z=16&base=pale"
-      }
-    },
-    "西新井": {
-      "level": "extreme",
-      "source": "auto",
-      "history": [],
-      "auto": {
-        "status": "ok",
-        "level": "extreme",
-        "checked_at": "2026/11/20",
-        "reasons": [
-          "洪水（想定最大規模）: 3〜5m（2階床上）",
-          "高潮（想定最大規模）: 0.5〜3m（1階床上）"
-        ],
-        "layers": {
-          "flood": {
-            "status": "ok",
-            "center": 3,
-            "nearby": 3
-          },
-          "hanran": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          },
-          "kagan": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          },
-          "hightide": {
-            "status": "ok",
-            "center": 2,
-            "nearby": 2
-          },
-          "tsunami": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          },
-          "naisui": {
-            "status": "unavailable"
-          },
-          "dosya": {
-            "status": "ok",
-            "center": 0,
-            "nearby": 0
-          }
-        },
-        "unknown_colors": []
-      },
-      "point": {
-        "lat": 35.7760626,
-        "lng": 139.789634,
-        "title": "西新井駅",
-        "source": "station",
-        "precision": "station",
-        "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.776063,139.789634&z=16&base=pale"
       }
     },
     "西船橋": {
@@ -4316,6 +4129,63 @@ const floodRiskData = {
         "source": "station",
         "precision": "station",
         "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.811547,139.917354&z=16&base=pale"
+      }
+    },
+    "高根公団": {
+      "level": "low",
+      "source": "auto",
+      "history": [],
+      "auto": {
+        "status": "ok",
+        "level": "low",
+        "checked_at": "2026/09/26",
+        "reasons": [
+          "調べた範囲に浸水・土砂災害の想定区域はありません"
+        ],
+        "layers": {
+          "flood": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "hanran": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "kagan": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "hightide": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "tsunami": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "naisui": {
+            "status": "unavailable"
+          },
+          "dosya": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          }
+        },
+        "unknown_colors": []
+      },
+      "point": {
+        "lat": 35.7308125,
+        "lng": 140.0302561,
+        "title": "高根公団駅",
+        "source": "station",
+        "precision": "station",
+        "map_url": "https://disaportal.gsi.go.jp/maps/?ll=35.730812,140.030256&z=16&base=pale"
       }
     },
     "高根木戸": {

@@ -3457,6 +3457,62 @@
         },
         "unknown_colors": []
       }
+    },
+    "埼玉県三郷市新和１": {
+      "checked_at": "2026-12-11",
+      "geocode": {
+        "lat": 35.820122,
+        "lng": 139.881897,
+        "title": "埼玉県三郷市新和一丁目",
+        "matches": 1,
+        "source": "gsi",
+        "query": "埼玉県三郷市新和一丁目",
+        "precision": "chome"
+      },
+      "hazard": {
+        "status": "ok",
+        "level": "extreme",
+        "reasons": [
+          "洪水（想定最大規模）: 3〜5m（2階床上）",
+          "周辺150m以内に家屋倒壊等氾濫想定区域（河岸侵食）"
+        ],
+        "layers": {
+          "flood": {
+            "status": "ok",
+            "center": 3,
+            "nearby": 3
+          },
+          "hanran": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "kagan": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 1
+          },
+          "hightide": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "tsunami": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "naisui": {
+            "status": "unavailable"
+          },
+          "dosya": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          }
+        },
+        "unknown_colors": []
+      }
     }
   },
   "stations": {
@@ -7819,7 +7875,7 @@
     }
   },
   "layer_check": {
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-11",
     "layers": {
       "flood": "available",
       "hanran": "available",

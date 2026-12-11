@@ -2375,6 +2375,54 @@ const stationCommuteData = {
         "route_summary": "県庁前→[乗換2回]→東京",
         "lines_used": "千葉都市モノレール,総武線快速,丸ノ内線",
         "exit_info": ""
+    },
+    "喜多見": {
+        "line": "",
+        "train_min": 41,
+        "station_to_office_min": 48,
+        "transfers": 1,
+        "arrival_station": "大手町(東京都)",
+        "arrival_walk_min": 4,
+        "transit_walk_min": 3,
+        "route_summary": "喜多見→[乗換1回]→大手町(東京都)",
+        "lines_used": "小田急線",
+        "exit_info": ""
+    },
+    "久地": {
+        "line": "",
+        "train_min": 38,
+        "station_to_office_min": 47,
+        "transfers": 1,
+        "arrival_station": "大手町(東京都)",
+        "arrival_walk_min": 6,
+        "transit_walk_min": 3,
+        "route_summary": "久地→[乗換1回]→大手町(東京都)",
+        "lines_used": "南武線,田園都市線",
+        "exit_info": ""
+    },
+    "北大宮": {
+        "line": "",
+        "train_min": 36,
+        "station_to_office_min": 53,
+        "transfers": 2,
+        "arrival_station": "大手町(東京都)",
+        "arrival_walk_min": 11,
+        "transit_walk_min": 6,
+        "route_summary": "北大宮→[乗換2回]→大手町(東京都)",
+        "lines_used": "東武アーバンパークライン,宇都宮線,丸ノ内線",
+        "exit_info": ""
+    },
+    "大宮公園": {
+        "line": "",
+        "train_min": 41,
+        "station_to_office_min": 58,
+        "transfers": 2,
+        "arrival_station": "大手町(東京都)",
+        "arrival_walk_min": 11,
+        "transit_walk_min": 6,
+        "route_summary": "大宮公園→[乗換2回]→大手町(東京都)",
+        "lines_used": "東武アーバンパークライン,高崎線,丸ノ内線",
+        "exit_info": ""
     }
 };
 
