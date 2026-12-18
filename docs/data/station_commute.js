@@ -2423,6 +2423,30 @@ const stationCommuteData = {
         "route_summary": "大宮公園→[乗換2回]→大手町(東京都)",
         "lines_used": "東武アーバンパークライン,高崎線,丸ノ内線",
         "exit_info": ""
+    },
+    "国道": {
+        "line": "",
+        "train_min": 37,
+        "station_to_office_min": 52,
+        "transfers": 1,
+        "arrival_station": "大手町(東京都)",
+        "arrival_walk_min": 12,
+        "transit_walk_min": 3,
+        "route_summary": "国道→[乗換1回]→大手町(東京都)",
+        "lines_used": "鶴見線,京浜東北線",
+        "exit_info": ""
+    },
+    "花月総持寺": {
+        "line": "",
+        "train_min": 43,
+        "station_to_office_min": 55,
+        "transfers": 2,
+        "arrival_station": "大手町(東京都)",
+        "arrival_walk_min": 6,
+        "transit_walk_min": 6,
+        "route_summary": "花月総持寺→[乗換2回]→大手町(東京都)",
+        "lines_used": "京急本線,東西線",
+        "exit_info": ""
     }
 };
 

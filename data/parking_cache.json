@@ -5318,5 +5318,320 @@
     "parking_fee": 1.1,
     "parking_dist": 0,
     "parking_text": "敷地内11000円"
+  },
+  "https://suumo.jp/chintai/jnc_000110682173/?bc=100539072452": {
+    "parking_fee": 2.4948,
+    "parking_dist": 526,
+    "parking_text": "近隣526m24948円"
+  },
+  "https://suumo.jp/chintai/jnc_000111849207/?bc=100541444405": {
+    "parking_fee": 1.21,
+    "parking_dist": 0,
+    "parking_text": "敷地内12100円"
+  },
+  "https://suumo.jp/chintai/jnc_000108111237/?bc=100514084582": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111867491/?bc=100481008519": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料/平置駐"
+  },
+  "https://suumo.jp/chintai/jnc_000111388560/?bc=100539472458": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料/平置駐"
+  },
+  "https://suumo.jp/chintai/jnc_000111757542/?bc=100539266522": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000105082331/?bc=100541815991": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111517100/?bc=100542552845": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000109728593/?bc=100534450384": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111835115/?bc=100542208792": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料/駐2台可"
+  },
+  "https://suumo.jp/chintai/jnc_000104857852/?bc=100540989093": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000104863181/?bc=100488784954": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111732700/?bc=100538119317": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111223721/?bc=100537873769": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111385815/?bc=100537235327": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111385816/?bc=100500385811": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111805950/?bc=100535208227": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111296325/?bc=100541296504": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111901485/?bc=100542671214": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料/駐2台可"
+  },
+  "https://suumo.jp/chintai/jnc_000111726423/?bc=100541441025": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111589918/?bc=100539245429": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000109707501/?bc=100534692707": {
+    "parking_fee": 1.1,
+    "parking_dist": 20,
+    "parking_text": "近隣20m11000円"
+  },
+  "https://suumo.jp/chintai/jnc_000110055910/?bc=100538376257": {
+    "parking_fee": 1.782,
+    "parking_dist": 196,
+    "parking_text": "近隣196m17820円"
+  },
+  "https://suumo.jp/chintai/jnc_000111380680/?bc=100522272403": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111615828/?bc=100541168987": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111818121/?bc=100542098846": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111604117/?bc=100540417598": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111818267/?bc=100542077789": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料/駐2台可"
+  },
+  "https://suumo.jp/chintai/jnc_000111637299/?bc=100529331014": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111077731/?bc=100536600345": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000110201236/?bc=100538104488": {
+    "parking_fee": 0.99,
+    "parking_dist": 102,
+    "parking_text": "近隣102m9900円"
+  },
+  "https://suumo.jp/chintai/jnc_000111648976/?bc=100531800138": {
+    "parking_fee": 1.0,
+    "parking_dist": 0,
+    "parking_text": "敷地内10000円"
+  },
+  "https://suumo.jp/chintai/jnc_000111618425/?bc=100500107921": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料/駐2台可"
+  },
+  "https://suumo.jp/chintai/jnc_000111761614/?bc=100541644902": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111354732/?bc=100529164738": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000095332169/?bc=100537982362": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111880217/?bc=100542615638": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111768398/?bc=100542448275": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111768374/?bc=100533697824": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料/平置駐"
+  },
+  "https://suumo.jp/chintai/jnc_000108144303/?bc=100514345429": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111859583/?bc=100542552262": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000109911330/?bc=100537982420": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000109932247/?bc=100537373196": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111892384/?bc=100542610215": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111827015/?bc=100542419791": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000109965383/?bc=100537986354": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111839271/?bc=100542264070": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111833310/?bc=100542202673": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111827014/?bc=100542181297": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000089194870/?bc=100534866250": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111818443/?bc=100542105769": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料/平置駐"
+  },
+  "https://suumo.jp/chintai/jnc_000111790510/?bc=100541895438": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000090311268/?bc=100527978629": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111506270/?bc=100540027607": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111506268/?bc=100540050000": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111739602/?bc=100515179297": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000110644940/?bc=100539646066": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111670019/?bc=100532116079": {
+    "parking_fee": 0.77,
+    "parking_dist": 0,
+    "parking_text": "敷地内7700円"
+  },
+  "https://suumo.jp/chintai/jnc_000109998418/?bc=100528267443": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111818459/?bc=100541753062": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "-"
+  },
+  "https://suumo.jp/chintai/jnc_000110559765/?bc=100536860774": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000111768504/?bc=100541703642": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
+  },
+  "https://suumo.jp/chintai/jnc_000110069258/?bc=100520489337": {
+    "parking_fee": 0.0,
+    "parking_dist": 0,
+    "parking_text": "付無料"
   }
 }

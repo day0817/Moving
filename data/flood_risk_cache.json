@@ -3513,6 +3513,118 @@
         },
         "unknown_colors": []
       }
+    },
+    "千葉県千葉市花見川区幕張町３": {
+      "checked_at": "2026-12-18",
+      "geocode": {
+        "lat": 35.667706,
+        "lng": 140.055176,
+        "title": "千葉県千葉市花見川区幕張町三丁目",
+        "matches": 1,
+        "source": "gsi",
+        "query": "千葉県千葉市花見川区幕張町三丁目",
+        "precision": "chome"
+      },
+      "hazard": {
+        "status": "ok",
+        "level": "low",
+        "reasons": [
+          "調べた範囲に浸水・土砂災害の想定区域はありません"
+        ],
+        "layers": {
+          "flood": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "hanran": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "kagan": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "hightide": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "tsunami": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "naisui": {
+            "status": "unavailable"
+          },
+          "dosya": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          }
+        },
+        "unknown_colors": []
+      }
+    },
+    "千葉県市川市二俣２": {
+      "checked_at": "2026-12-18",
+      "geocode": {
+        "lat": 35.703537,
+        "lng": 139.955856,
+        "title": "千葉県市川市二俣二丁目",
+        "matches": 1,
+        "source": "gsi",
+        "query": "千葉県市川市二俣二丁目",
+        "precision": "chome"
+      },
+      "hazard": {
+        "status": "ok",
+        "level": "extreme",
+        "reasons": [
+          "洪水（想定最大規模）: 0.5〜3m（1階床上）",
+          "高潮（想定最大規模）: 3〜5m（2階床上）",
+          "津波: 0.5〜3m（1階床上）"
+        ],
+        "layers": {
+          "flood": {
+            "status": "ok",
+            "center": 2,
+            "nearby": 2
+          },
+          "hanran": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "kagan": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "hightide": {
+            "status": "ok",
+            "center": 3,
+            "nearby": 3
+          },
+          "tsunami": {
+            "status": "ok",
+            "center": 2,
+            "nearby": 2
+          },
+          "naisui": {
+            "status": "unavailable"
+          },
+          "dosya": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          }
+        },
+        "unknown_colors": []
+      }
     }
   },
   "stations": {
@@ -7872,10 +7984,116 @@
         },
         "unknown_colors": []
       }
+    },
+    "京成幕張": {
+      "checked_at": "2026-12-18",
+      "geocode": {
+        "lat": 35.6609357,
+        "lng": 140.0556706,
+        "title": "京成幕張駅",
+        "source": "station",
+        "precision": "station"
+      },
+      "hazard": {
+        "status": "ok",
+        "level": "medium",
+        "reasons": [
+          "周辺150m以内に 高潮（想定最大規模） 0.5〜3m（1階床上） の区域"
+        ],
+        "layers": {
+          "flood": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "hanran": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "kagan": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "hightide": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 2
+          },
+          "tsunami": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "naisui": {
+            "status": "unavailable"
+          },
+          "dosya": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          }
+        },
+        "unknown_colors": []
+      }
+    },
+    "幕張": {
+      "checked_at": "2026-12-18",
+      "geocode": {
+        "lat": 35.6593791,
+        "lng": 140.0579299,
+        "title": "幕張駅",
+        "source": "station",
+        "precision": "station"
+      },
+      "hazard": {
+        "status": "ok",
+        "level": "medium",
+        "reasons": [
+          "高潮（想定最大規模）: 0.5m未満（床下程度）"
+        ],
+        "layers": {
+          "flood": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "hanran": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "kagan": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "hightide": {
+            "status": "ok",
+            "center": 1,
+            "nearby": 1
+          },
+          "tsunami": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          },
+          "naisui": {
+            "status": "unavailable"
+          },
+          "dosya": {
+            "status": "ok",
+            "center": 0,
+            "nearby": 0
+          }
+        },
+        "unknown_colors": []
+      }
     }
   },
   "layer_check": {
-    "checked_at": "2026-12-11",
+    "checked_at": "2026-12-18",
     "layers": {
       "flood": "available",
       "hanran": "available",
